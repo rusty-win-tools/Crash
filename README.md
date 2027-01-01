@@ -39,6 +39,13 @@ Compare the hash with the entry in [SHA256SUMS.txt](https://github.com/rusty-win
 
 **Privacy.** Reports stay in memory until exported. Names, file paths, software versions, identifiers, messages and source errors may be sensitive. Review exports before sharing; the app does not upload them. Appearance and Worksets are stored under `%LOCALAPPDATA%\Rusty\Crash.WinUI`.
 
+## App updates
+
+**App updates > Check for updates** compares this copy with the latest stable release on GitHub.
+Turn on **Check automatically** for daily checks while the app is open and an in-app notice for each new version.
+Checks are optional and off by default. They request only this app's public release address, never upload
+your files or install anything. Check preferences and results are saved locally.
+
 ## Worksets and offline guide
 
 Open **Worksets** from the sidebar or press **Ctrl+Alt+J**. Search page names,
